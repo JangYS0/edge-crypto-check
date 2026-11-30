@@ -1,0 +1,12 @@
+{
+  "name": "edge-crypto-check",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency CLI to detect Node-only crypto, Buffer, and fs APIs in Next.js Edge Middleware and Cloudflare Workers before runtime crashes.",
+  "bin": {
+    "edge-crypto-check": "./bin/cli.mjs"
+  },
+  "keywords": ["nextjs", "edge-runtime", "web-crypto", "middleware", "cloudflare-workers", "linter"],
+  "license": "MIT",
+  "homepage": "https://global-utils.com/en/blog/nextjs-middleware-edge-runtime-unsupported-node-crypto"
+}
