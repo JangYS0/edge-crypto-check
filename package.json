@@ -6,7 +6,22 @@
   "bin": {
     "edge-crypto-check": "./bin/cli.mjs"
   },
-  "keywords": ["nextjs", "edge-runtime", "web-crypto", "middleware", "cloudflare-workers", "linter"],
+  "keywords": [
+    "nextjs",
+    "edge-runtime",
+    "web-crypto",
+    "middleware",
+    "cloudflare-workers",
+    "linter"
+  ],
   "license": "MIT",
-  "homepage": "https://global-utils.com/en/blog/nextjs-middleware-edge-runtime-unsupported-node-crypto"
+  "homepage": "https://global-utils.com/en",
+  "author": "Yunseok Jang",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JangYS0/edge-crypto-check.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
 }
